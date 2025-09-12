@@ -1,0 +1,4 @@
+name = "worker-simple-redirect"
+main = "src/entry.py"
+compatibility_date = "2025-09-12"
+compatibility_flags = ["python_workers"]
